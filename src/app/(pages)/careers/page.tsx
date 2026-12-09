@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Heart, DollarSign, BookOpen, Home, Utensils, Award, Plane, MapPin, Mail, FileText, ArrowRight, ExternalLink } from 'lucide-react';
+import { Heart, DollarSign, BookOpen, Home, Utensils, Award, Plane, MapPin, Mail, FileText, ArrowRight, ExternalLink, ShieldCheck } from 'lucide-react';
 import CareerForm from '@/components/forms/CareerForm';
 import { careersPageSchema, breadcrumbSchema } from '@/lib/schemas';
 
@@ -240,6 +240,23 @@ export default function CareersPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Safeguarding Commitment Section */}
+      <section className="py-16 md:py-24 bg-white border-b border-gray-200">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-md border-t-4 border-accent p-8 text-center">
+            <div className="text-accent flex justify-center mb-4">
+              <ShieldCheck size={32} />
+            </div>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-navy mb-6">
+              Our Commitment to Safeguarding
+            </h2>
+            <p className="text-gray-700 leading-relaxed">
+              Weihai Zhongshi Foreign School (WZFS) is committed to safeguarding and promoting the welfare of children and expects all staff to share this commitment. Any offer of employment is strictly conditional upon satisfactory pre-employment verification, including identity, qualification, and apostilled criminal background checks, as well as valid Chinese work authorization. All faculty are bound by the WZFS Staff Code of Conduct.
+            </p>
           </div>
         </div>
       </section>
